@@ -419,7 +419,7 @@ $("form").addEventListener("submit",async e=>{
   if(document.querySelector('[name="_honey"]').value)return;
   const btn=$("submit"); btn.disabled=true; btn.textContent="Sending...";
   const lines=summary(), s=S[cur];
-  const data={_subject:`New ${s.name.replace("&amp;","&")} request from ${$("name").value.trim()}`,_template:"table",_captcha:"false"};
+  const data={_subject:`New ${s.name.replace("&amp;","&")} request from ${$("name").value.trim()}`,_template:"table",_captcha:"false",_cc:"campbelldario89@gmail.com"};
   lines.forEach(l=>{const i=l.indexOf(": ");data[l.slice(0,i)]=l.slice(i+2);});
   let sent=false;
   try{
